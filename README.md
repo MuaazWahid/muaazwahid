@@ -8,12 +8,12 @@ current work:
 - researching project ideas.
 
 past work:
-
 - [GoodMem's official Claude marketplace plugin with 3.6k+ installs](https://claude.com/marketplace/plugins/goodmem)
 - [legal AI demo](https://casecite.site.goodmem.ai/)
 - [saving money by replacing Opus with GLM in CI/CD](https://goodmem.ai/blog/open-source-ci-audit-savings/)
-- [GoodMem docs + SDKs reconciler](https://goodmem.ai/blog/keeping-docs-and-sdks-in-step-with-the-api/)
+- [GoodMem docs + SDKs reconciler](https://goodmem.ai/blog/keeping-docs-and-sdks-in-step-with-the-api/)\
 
+past personal projects:
 - [wildfire prevention system](https://github.com/muaazwahid/wildfire-prevention-system)
 - [cauliflower leaf disease classification](https://github.com/MuaazWahid/cs550/blob/main/final/README.md)
 - [flymail](https://github.com/MuaazWahid/FlyMail)
