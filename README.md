@@ -1,4 +1,4 @@
-Hi! I'm a Software Engineer interested in AI, ML, and software infrastructure (AI systems, DevOps, Platform Engineering, etc.).
+Hi! I'm a Software Engineer interested in AI, ML, and infrastructure (AI systems, Platform Engineering, DevSecOps, etc.).
 
 - [mzwd.github@mailgw.com](mailto:mzwd.github@mailgw.com)
 - [linkedIn](https://www.linkedin.com/in/muaazwahid)
